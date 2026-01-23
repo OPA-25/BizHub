@@ -1,3 +1,9 @@
+// Admin (Username: admin, password: admin123)
+// Owner (Username: owner, password: owner123)
+// Staff (Username: staff, password: staff1)
+
+
+
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
