@@ -29,5 +29,5 @@ Database: MySQL
 
 AI Integration: OpenAI APIs
 
-🎥 Demo Video: Available on Telegram: https://t.me/BizHubsaas
+🎥 Demo Video: https://drive.google.com/file/d/199F6cXgT1aP90IKSlZSKnlPmAYkDAdkd/view?usp=sharing
 💻 Source Code: Available on GitHub: https://github.com/OPA-25/BizHubBizHub is 
